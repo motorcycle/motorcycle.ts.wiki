@@ -2,6 +2,13 @@
 
 Motorcycle.ts makes use of a number of issue and PR labels to communicate the type, status, scope, priority, and size of issues and pull requests. Here we will try to go in-depth about what each label category means and if required each individual label.
 
+## Table of contents
+- [Scope](#scope)
+- [Type](#type)
+- [Status](#status)
+- [Size](#size)
+- [Priority](#priority)
+
 ## Scope
 Labels belonging to the `Scope` category are meant to represent where in the Motorcycle code base is the issue addressing, or what package the changes of a PR are being made.
 
