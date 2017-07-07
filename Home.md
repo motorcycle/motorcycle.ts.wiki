@@ -7,3 +7,7 @@
 <div align='center'>
   <strong>A statically-typed, functional and reactive framework for modern browsers</strong>
 </div>
+
+<div align='center'>
+[![Chat with us](https://badges.gitter.im/motorcyclets/motorcycle.svg)](https://gitter.im/motorcyclets/motorcycle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+</div>
